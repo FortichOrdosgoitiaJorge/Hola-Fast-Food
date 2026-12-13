@@ -5,10 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#000000">
 <title>Hola Fast Food pedidos</title>
-<meta name="claude:search" content="Carta digital de un restaurante de comida rápida con pedidos por WhatsApp: el cliente busca en la carta, desliza cada categoría en filas horizontales, elige platos y opciones, arma su pedido, escoge domicilio o recoger y efectivo o transferencia, y lo envía como mensaje de WhatsApp. Diseño negro con dorado y títulos condensados en recuadros blancos, como la carta impresa. También llamado menú digital, carta QR o pedidos en línea.">
+<meta name="claude:search" content="Carta digital de un restaurante de comida rápida con pedidos por WhatsApp: el cliente busca en la carta, desliza cada categoría en filas horizontales, elige platos y opciones, arma su pedido, escoge domicilio o recoger y efectivo o transferencia, y lo envía como mensaje de WhatsApp. Diseño de página de tienda tipo app de domicilios: portada negra con franjas doradas, logo circular, pestañas subrayadas y tarjetas con botón + flotante. También llamado menú digital, carta QR o pedidos en línea.">
 <meta name="description" content="Carta de Hola Fast Food: picadas, patacones, salchipapas, hamburguesas y más. Arma tu pedido y envíalo por WhatsApp.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Kaushan+Script&family=Inter:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow:wght@400;500;600;700;800&display=swap">
 <style>
 :root{
   color-scheme:dark;
@@ -250,39 +250,108 @@ footer{text-align:center;color:var(--t3);font-size:12px;padding:30px 16px 10px;l
 footer b{color:var(--t2)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}html{scroll-behavior:auto}}
 @media (min-width:560px){.app{border-left:1px solid #141414;border-right:1px solid #141414;min-height:100vh}}
+
+/* ===== Estilo propio de Hola: página de tienda tipo app de domicilios ===== */
+html,body{font-family:Barlow,Inter,system-ui,sans-serif}
+body{background:#000}
+.demo{position:absolute;top:10px;right:12px;z-index:2;padding:0}
+.demo span{background:rgba(0,0,0,.6)}
+.hero{padding:0 0 4px;text-align:left}
+.cover{height:150px;background:
+  repeating-linear-gradient(135deg,rgba(245,184,0,.16) 0 2px,transparent 2px 22px),
+  radial-gradient(120% 140% at 85% 0%,#3a2c00 0%,#120e00 45%,#000 80%);border-bottom:1px solid #222}
+.store{display:flex;align-items:flex-end;gap:14px;padding:0 16px;margin-top:-52px}
+.hero .logo{width:112px;height:112px;flex:none;border-radius:50%;background:#000;border:3px solid #000;box-shadow:0 0 0 2px var(--y);margin:0;padding:4px}
+.store-t{padding-bottom:6px}
+.store-t h1{margin:0;font-family:Anton,Impact,sans-serif;font-weight:400;font-size:clamp(30px,8vw,38px);line-height:1.05;letter-spacing:.3px}
+.store-t p{margin:2px 0 0;color:var(--t3);font-size:15px}
+.hours{margin:14px 16px 0}
+.info{list-style:none;display:flex;flex-wrap:wrap;gap:6px 16px;margin:12px 16px 0;padding:0 0 14px;border-bottom:1px solid #1e1e1e;color:var(--t2);font-size:15px;font-weight:600}
+.info li{display:flex;align-items:center;gap:6px}
+.info svg{width:18px;height:18px;stroke:var(--y)}
+nav{margin-top:0;background:rgba(0,0,0,.94);border-bottom:1px solid #1e1e1e}
+nav .search{margin:10px 16px 0}
+.search input{height:46px;border-radius:99px;background:#141414;border-color:#141414}
+.tabs{gap:0;padding:4px 8px 0}
+.tab{height:46px;border:0;border-radius:0;background:none;padding:0 12px;font-family:Anton,Impact,sans-serif;font-weight:400;font-size:16px;letter-spacing:.5px;color:#8d8d8d;border-bottom:3px solid transparent}
+.tab svg{display:none}
+.tab.on{background:none;color:#fff;border-bottom-color:var(--y)}
+.block-h{padding:22px 16px 10px}
+.block-h h2{font-size:24px}
+.feat{width:min(86%,400px);flex-direction:row;border-radius:12px;background:#111;border-color:#1f1f1f}
+.feat .art{width:118px;height:auto;min-height:138px;flex:none}
+.feat .fb{flex:1;padding:12px}
+.feat .fc{font-size:13px;color:var(--y);font-weight:700}
+.feat .fn{font-family:Barlow,sans-serif;font-weight:800;font-size:18px;letter-spacing:0;color:#fff}
+.feat .fd{min-height:0}
+.art{background:repeating-linear-gradient(135deg,rgba(245,184,0,.09) 0 2px,transparent 2px 14px),#161616}
+.art::after{display:none}
+.art svg.ic{opacity:.8}
+.ch-h{margin:28px 0 10px}
+.sh{border:0;padding:0;min-height:0;border-left:4px solid var(--y);padding-left:10px;border-radius:0}
+.sh h2{font-size:22px;letter-spacing:.6px}
+.mc{position:relative;border-radius:12px;background:none;border:0;width:156px}
+.mc .art{height:140px;border-radius:12px;border:1px solid #1f1f1f}
+.mc.sm{width:128px}
+.mc.sm .art{height:84px}
+.mc .mb{padding:8px 2px 4px;gap:2px}
+.mc .mn{font-family:Barlow,sans-serif;font-weight:700;font-size:15px;letter-spacing:0;color:#fff;line-height:1.25}
+.mc .md{font-size:13px}
+.mc .mf{order:-1;margin-top:0;padding:0 0 2px}
+.mc .price{font-family:Barlow,sans-serif;font-weight:800;font-size:16px;letter-spacing:0}
+.mc .plus,.mc .qbadge{position:absolute;top:8px;right:8px;width:36px;min-width:36px;height:36px;border-radius:50%;background:#fff;box-shadow:0 4px 12px rgba(0,0,0,.5)}
+.mc .plus svg{stroke:#000}
+.mc .qbadge{background:var(--y);color:#000}
+.mc.in .art{border-color:var(--y)}
+.arrows button{background:#111;border-color:#222}
+.price{font-family:Barlow,sans-serif;font-weight:800;letter-spacing:0}
+.bar{padding:0 16px calc(16px + env(safe-area-inset-bottom));background:none}
+.bar button{max-width:440px;height:56px;border-radius:99px;background:var(--y);color:#000;box-shadow:0 10px 30px rgba(0,0,0,.6)}
+.bar .cnt{background:#000;color:var(--y);border-radius:50%}
+.toast{top:auto;bottom:92px;transform:translate(-50%,12px);opacity:0;visibility:hidden;background:#fff;color:#000;border:0;transition:opacity .25s,transform .25s,visibility .25s}
+.toast svg{stroke:#000}
+.toast.show{transform:translate(-50%,0);opacity:1;visibility:visible}
+.sheet{border-radius:20px 20px 0 0;background:#0e0e0e}
+.dt h3,.ct h3{font-family:Barlow,sans-serif;font-weight:800;letter-spacing:0}
+.sum b{font-family:Barlow,sans-serif;font-weight:800}
+.item .in-n{color:#fff}
+.bell{border:0;border-radius:0;margin:34px 0 0;background:var(--y);color:#000;padding:16px}
+.bell svg path{fill:#000}
 </style>
 </head>
 <body>
 <div class="app">
   <div class="demo"><span>Versión demo</span></div>
   <header class="hero">
-    <img class="logo" src="logo.svg" alt="Hola Fast Food" width="170" height="170">
-    <p>Picadas, patacones, salchipapas y hamburguesas.<br>Arma tu pedido y <b>envíalo directo a WhatsApp</b>.</p>
-    <div class="hours" id="hours"><i></i><span>Todos los días de 5:30 a 11:30 p. m.</span></div>
-    <div class="facts">
-      <div class="fact"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h11v8H3z"/><path d="M14 10h4l3 3v2h-7"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/></svg><span>Domicilios</span></div>
-      <div class="fact"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1 12H6z"/><path d="M9 8a3 3 0 0 1 6 0"/></svg><span>Para recoger</span></div>
-      <div class="fact"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="2"/><path d="M3 10h18"/><path d="M7 15h3"/></svg><span>Efectivo · Transferencia</span></div>
+    <div class="cover" aria-hidden="true"></div>
+    <div class="store">
+      <img class="logo" src="logo.svg" alt="Hola Fast Food" width="112" height="112">
+      <div class="store-t">
+        <h1>Hola Fast Food</h1>
+        <p>Comida rápida · Montelíbano, Córdoba</p>
+      </div>
     </div>
+    <div class="hours" id="hours"><i></i><span>Todos los días de 5:30 a 11:30 p. m.</span></div>
+    <ul class="info">
+      <li><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h11v8H3z"/><path d="M14 10h4l3 3v2h-7"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/></svg>Domicilio</li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1 12H6z"/><path d="M9 8a3 3 0 0 1 6 0"/></svg>Recoger</li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="2"/><path d="M3 10h18"/><path d="M7 15h3"/></svg>Efectivo o transferencia</li>
+    </ul>
   </header>
 
-  <div class="search">
-    <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
-    <label for="q" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Buscar en la carta</label>
-    <input id="q" type="search" placeholder="¿Qué se te antoja? Ej: picada, solomito…" autocomplete="off">
-    <button class="clr" id="qclr" type="button" aria-label="Borrar búsqueda" hidden>✕</button>
-  </div>
-
-  <nav aria-label="Categorías"><div class="tabs" id="tabs"></div></nav>
+  <nav aria-label="Categorías">
+    <div class="search">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+      <label for="q" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Buscar en la carta</label>
+      <input id="q" type="search" placeholder="Buscar en Hola Fast Food" autocomplete="off">
+      <button class="clr" id="qclr" type="button" aria-label="Borrar búsqueda" hidden>✕</button>
+    </div>
+    <div class="tabs" id="tabs"></div>
+  </nav>
 
   <div id="featWrap">
-    <div class="block-h"><h2>Para <em>antojarse</em></h2><small>Desliza →</small></div>
+    <div class="block-h"><h2>Destacados</h2></div>
     <div class="rail" id="rail"></div>
-  </div>
-
-  <div id="gridWrap">
-    <div class="block-h"><h2>Explora la <em>carta</em></h2><small>Toca una categoría</small></div>
-    <div id="cgrid"></div>
   </div>
 
   <main id="menu"></main>
@@ -292,7 +361,7 @@ footer b{color:var(--t2)}
   <footer><b>Hola Fast Food</b> · Montelíbano, Córdoba<br>Todos los días de 5:30 a 11:30 p. m. · fines de semana y festivos se reciben pedidos hasta las 12:00 m<br>Pedidos por WhatsApp · Precios en pesos colombianos</footer>
 </div>
 
-<div class="bar" id="bar"><button id="openCart" type="button"><span class="cnt" id="cnt">0</span><span class="grow">Ver mi pedido</span><span id="barTotal">$0</span></button></div>
+<div class="bar" id="bar"><button id="openCart" type="button"><span class="cnt" id="cnt">0</span><span class="grow">Ver pedido</span><span id="barTotal">$0</span></button></div>
 
 <div class="toast" id="toast" role="status" aria-live="polite"><svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span id="toastT"></span></div>
 
@@ -434,6 +503,7 @@ function renderTabs(){
   $("#tabs").innerHTML = MENU.map((c,i)=>`<a href="#${c.id}" class="tab${i?'':' on'}" data-t="${c.id}">${icon(c.id)}${esc(c.t)}</a>`).join("");
 }
 function renderGrid(){
+  if(!$("#cgrid")) return;
   $("#cgrid").innerHTML = Object.entries(GROUPS).map(([g,label])=>{
     const cs = MENU.filter(c=>c.g===g);
     return `<div class="grid-g"><h3>${label}</h3><div class="cgrid">${cs.map(c=>`<a class="gcard" href="#${c.id}" data-t="${c.id}">${icon(c.id)}<b>${esc(c.t)}</b><small>${c.items.length} ${c.items.length===1?'opción':'opciones'}</small></a>`).join("")}</div></div>`;
@@ -441,7 +511,7 @@ function renderGrid(){
 }
 function renderFeat(){
   $("#rail").innerHTML = ALL.filter(i=>i.f).map(it=>`<button type="button" class="feat" data-open="${it.uid}">
-    ${art(it)}<div class="fb"><div class="fn">${esc(it.fn)}</div><div class="fd">${esc(it.d||"")}</div>
+    ${art(it)}<div class="fb"><div class="fc">${esc(CAT[it.cat].t)}</div><div class="fn">${esc(it.fn)}</div><div class="fd">${esc(it.d||"")}</div>
     <div class="fr"><span class="price">${fmt(fromPrice(it))}</span><span class="plus" aria-hidden="true">${PLUS}</span></div></div></button>`).join("");
 }
 function renderMenu(filter=""){
@@ -451,7 +521,6 @@ function renderMenu(filter=""){
   MENU.forEach(c=>{
     const items = c.items.filter(it => !q || norm(it.fn+" "+(it.d||"")+" "+(it.o?it.o.v.join(" "):"")+" "+c.t).includes(q));
     if(!items.length) return; any = true;
-    if(c.g!==lastG){ lastG=c.g; const w=GROUPS[c.g].split(" "); html += `<div class="gdiv" aria-hidden="true"><span>${w.length>1?w.slice(0,-1).join(" ")+" <em>"+w.at(-1)+"</em>":"<em>"+w[0]+"</em>"}</span><i></i></div>`; }
     const many = items.length>1;
     html += `<section class="cat${seen.has(c.id)||q?'':' rv'}" id="${c.id}"><div class="ch-h"><div class="sh"><h2>${esc(c.t.toUpperCase())}</h2></div>${many?`<div class="arrows"><button type="button" data-rail="${c.id}" data-dir="-1" aria-label="Anterior en ${esc(c.t)}"><svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" data-rail="${c.id}" data-dir="1" aria-label="Siguiente en ${esc(c.t)}"><svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>`:""}</div><div class="crail" id="r-${c.id}" tabindex="0" aria-label="${esc(c.t)}, desliza para ver más">`;
     items.forEach(it=>{
@@ -467,7 +536,7 @@ function renderMenu(filter=""){
   const keep = {}; document.querySelectorAll(".crail").forEach(r=>keep[r.id]=r.scrollLeft);
   $("#menu").innerHTML = any ? html : `<p class="empty">No encontramos “${esc(filter)}”. Prueba con otra palabra.</p>`;
   document.querySelectorAll(".crail").forEach(r=>{ if(keep[r.id]) r.scrollLeft = keep[r.id]; });
-  $("#featWrap").style.display = q ? "none" : ""; $("#gridWrap").style.display = q ? "none" : "";
+  $("#featWrap").style.display = q ? "none" : "";
   observe();
 }
 function refresh(bump){
