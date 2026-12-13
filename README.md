@@ -2,7 +2,7 @@
 
 Carta web de **Hola Fast Food** (Montelíbano, Córdoba). El cliente arma su pedido desde el celular y lo envía por WhatsApp al restaurante, completo y con el total sumado.
 
-**Sitio:** pendiente de publicar en Cloudflare Workers.
+**Sitio:** https://hola-fast-food.vibrasgrill.workers.dev
 
 ---
 
@@ -139,7 +139,7 @@ Si algo se daña, en GitHub puedes volver a la versión anterior desde el histor
 
 Se publica en **Cloudflare Workers** (plan gratis), igual que Vibras Grill.
 
-- **Automática:** conecta este repositorio al Worker en Cloudflare y cada cambio guardado en la rama principal se publica solo.
+- **Automática:** cada cambio guardado en la rama principal se publica solo (Worker `hola-fast-food`, conectado a este repositorio).
 - **Manual (desde el PC):** con Node.js instalado, desde la carpeta del proyecto:
   ```
   npx wrangler deploy
