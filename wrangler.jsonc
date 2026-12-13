@@ -1,0 +1,10 @@
+{
+  // Configuración del Worker en Cloudflare.
+  // "name" es el nombre del Worker: la dirección queda hola-fast-food.<tu-subdominio>.workers.dev
+  "name": "hola-fast-food",
+  "compatibility_date": "2026-12-13",
+  "assets": {
+    // Solo se publica lo que está dentro de public/
+    "directory": "./public"
+  }
+}
