@@ -38,10 +38,11 @@ hola-fast-food/
 ├── public/              ← Lo que se publica en internet
 │   ├── index.html       ← Diseño y funcionamiento (casi nunca se toca)
 │   ├── menu.js          ← CARTA Y CONFIGURACIÓN (lo que se edita)
-│   ├── logo.png         ← Logo del restaurante
+│   ├── logo.svg         ← Logo del restaurante (vector)
 │   └── pago-qr.png      ← QR de pago por transferencia (de prueba)
 ├── marca/               ← Material de marca (no se publica)
-│   └── logo-hola-fast-food.png
+│   ├── logo-hola-fast-food.svg
+│   └── logo-hola-fast-food-HD.png
 ├── wrangler.jsonc       ← Configuración de Cloudflare
 └── README.md
 ```
