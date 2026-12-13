@@ -29,7 +29,7 @@ button{font:inherit;cursor:pointer;color:inherit}
 
 /* Hero */
 .hero{padding:14px 18px 6px;text-align:center;position:relative}
-.hero .logo{width:170px;height:170px;display:block;margin:0 auto}
+.hero .logo{width:170px;height:170px;object-fit:contain;display:block;margin:0 auto}
 .hero p{margin:8px 0 0;color:var(--t2);font-size:15px;line-height:1.45}
 .hero p b{color:var(--y)}
 .hours{display:inline-flex;align-items:center;gap:8px;margin-top:12px;font-size:13px;font-weight:700;color:var(--t2);border:1px solid var(--line);border-radius:99px;padding:6px 12px}
@@ -256,13 +256,7 @@ footer b{color:var(--t2)}
 <div class="app">
   <div class="demo"><span>Versión demo</span></div>
   <header class="hero">
-    <svg class="logo" viewBox="0 0 200 200" role="img" aria-label="Hola Fast Food">
-      <path d="M104 18c46 2 80 38 78 84-2 44-40 80-86 78-44-2-78-40-76-84 1-26 14-49 34-63" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round"/>
-      <path d="M56 30c-6 4-11 9-15 14" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
-      <path d="M150 40c16 14 26 34 25 56" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".7"/>
-      <text x="100" y="114" text-anchor="middle" font-family="Kaushan Script,cursive" font-size="64" fill="#fff">Hola</text>
-      <text x="104" y="140" text-anchor="middle" font-family="Inter,sans-serif" font-size="13" fill="#fff">Fast Food</text>
-    </svg>
+    <img class="logo" src="logo.png" alt="Hola Fast Food" width="170" height="170">
     <p>Picadas, patacones, salchipapas y hamburguesas.<br>Arma tu pedido y <b>envíalo directo a WhatsApp</b>.</p>
     <div class="hours" id="hours"><i></i><span>Todos los días de 5:30 a 11:30 p. m.</span></div>
     <div class="facts">

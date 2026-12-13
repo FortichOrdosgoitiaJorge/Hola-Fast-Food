@@ -1,8 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Hola Fast Food">
-      <rect width="200" height="200" fill="#000"/><path d="M104 18c46 2 80 38 78 84-2 44-40 80-86 78-44-2-78-40-76-84 1-26 14-49 34-63" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round"/>
-      <path d="M56 30c-6 4-11 9-15 14" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
-      <path d="M150 40c16 14 26 34 25 56" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".7"/>
-      <text x="100" y="114" text-anchor="middle" font-family="Kaushan Script,cursive" font-size="64" fill="#fff">Hola</text>
-      <text x="104" y="140" text-anchor="middle" font-family="Inter,sans-serif" font-size="13" fill="#fff">Fast Food</text>
-    </svg>
